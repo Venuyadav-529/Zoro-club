@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ZVR Club</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: Arial, Helvetica, sans-serif; }
+    body { background: #0f172a; color: #e5e7eb; line-height: 1.6; }
+    header { background: linear-gradient(135deg, #7c3aed, #2563eb); padding: 60px 20px; text-align: center; }
+    header h1 { font-size: 3rem; margin-bottom: 10px; }
+    header p { font-size: 1.2rem; opacity: 0.9; }
+
+    nav { background: #020617; padding: 12px 20px; position: sticky; top: 0; z-index: 10; }
+    nav ul { display: flex; justify-content: center; gap: 30px; list-style: none; }
+    nav a { color: #e5e7eb; text-decoration: none; font-weight: bold; }
+    nav a:hover { color: #93c5fd; }
+
+    section { padding: 60px 20px; max-width: 1100px; margin: auto; }
+    section h2 { font-size: 2.2rem; margin-bottom: 20px; text-align: center; }
+    section p { max-width: 800px; margin: auto; text-align: center; color: #cbd5f5; }
+
+    .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 25px; margin-top: 40px; }
+    .card { background: #020617; padding: 25px; border-radius: 12px; box-shadow: 0 10px 25px rgba(0,0,0,0.3); }
+    .card h3 { margin-bottom: 10px; color: #a5b4fc; }
+
+    .gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 15px; margin-top: 40px; }
+    .gallery div { background: #1e293b; height: 160px; border-radius: 10px; display: flex; align-items: center; justify-content: center; color: #94a3b8; }
+
+    footer { background: #020617; text-align: center; padding: 30px 20px; margin-top: 60px; }
+    footer p { color: #94a3b8; }
+
+    .btn { display: inline-block; margin-top: 25px; padding: 12px 30px; background: #6366f1; color: white; border-radius: 25px; text-decoration: none; font-weight: bold; }
+    .btn:hover { background: #4f46e5; }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>ZVR Club</h1>
+    <p>Ride • Vibe • Repeat</p>
+    <a href="#join" class="btn">Join the Club</a>
+  </header>
+
+  <nav>
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#activities">Activities</a></li>
+      <li><a href="#gallery">Gallery</a></li>
+      <li><a href="#join">Join</a></li>
+    </ul>
+  </nav>
+
+  <section id="about">
+    <h2>About ZVR Club</h2>
+    <p>ZVR Club is a community-driven club built for passion, friendship, and unforgettable moments. Whether it's rides, meetups, or late-night talks, ZVR is all about the vibe.</p>
+  </section>
+
+  <section id="activities">
+    <h2>What We Do</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>Group Rides</h3>
+        <p>Weekend rides, long tours, and spontaneous trips with the crew.</p>
+      </div>
+      <div class="card">
+        <h3>Meetups</h3>
+        <p>Hangouts, celebrations, and bonding beyond the road.</p>
+      </div>
+      <div class="card">
+        <h3>Events</h3>
+        <p>Special rides, challenges, and club-exclusive events.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="gallery">
+    <h2>Gallery</h2>
+    <div class="gallery">
+      <div>Photo 1</div>
+      <div>Photo 2</div>
+      <div>Photo 3</div>
+      <div>Photo 4</div>
+    </div>
+  </section>
+
+  <section id="join">
+    <h2>Join ZVR Club</h2>
+    <p>Be part of a club that values loyalty, fun, and unforgettable journeys.</p>
+    <a href="mailto:zvrclub@email.com" class="btn">Contact Us</a>
+  </section>
+
+  <footer>
+    <p>© 2025 ZVR Club. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
